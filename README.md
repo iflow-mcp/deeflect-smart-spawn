@@ -1,4 +1,24 @@
-# Smart Spawn
+<p align="center">
+  <h1 align="center">Smart Spawn</h1>
+</p>
+
+<p align="center">
+  <strong>Intelligent model routing for AI agents</strong>
+</p>
+
+<p align="center">
+  <a href="https://ss.deeflect.com"><img src="https://img.shields.io/badge/Live-ss.deeflect.com-black?style=flat-square" alt="Live" /></a>
+  <img src="https://img.shields.io/badge/models-340%2B-blue?style=flat-square" alt="340+ models" />
+  <img src="https://img.shields.io/badge/data%20sources-5-orange?style=flat-square" alt="5 sources" />
+  <img src="https://img.shields.io/badge/language-TypeScript-blue?style=flat-square" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT" />
+</p>
+
+<p align="center">
+  <a href="https://ss.deeflect.com">API</a> · <a href="https://blog.deeflect.com">Blog</a> · <a href="https://deeflect.com">Author</a>
+</p>
+
+---
 
 Intelligent model routing for [OpenClaw](https://github.com/openclaw/openclaw). Automatically picks the best AI model for any task based on real benchmark data from 5 sources.
 
